@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+*.db
+
+# Generated exports
+crosswalk_export.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

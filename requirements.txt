@@ -1,0 +1,2 @@
+# NIST 800-53 Control Mapper has no third-party dependencies.
+# It runs on the Python 3.8+ standard library only.
